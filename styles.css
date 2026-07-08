@@ -1,0 +1,120 @@
+body,html
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', helvetica, sans-serif;
+    heght: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+body {
+    line-height: 1.6;
+}
+header {
+    box-shadow: 0 2px 5x rgba(0, 0, 0, 0.1);
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.logo{
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #333;
+}
+.nav-links{
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+
+}
+.nav-links a{
+    text-decoration: none;
+    color: #333;
+  
+}
+#hero{
+        padding: top ; 2rem;
+        min-height: 100vh;
+        background: linear-gradient(rgba(0,0,0,0,5), rgba(0,0,0,0.5)), url('img/planta inteligente.jpg') ;
+        background-size: cover;
+        background-position: center;
+        desplay: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        color: #fff;
+        padding: 0 1rem;
+
+
+}
+
+hero h2{
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.cta-button{
+    background-color: #00ffc3;
+    color: #fff;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 1rem;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.cta-button:hover{
+    background-color: #00e6b8;
+}
+
+#ver-mas-sobre-este-proyecto{
+    padding: 4rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    
+
+}
+
+#estructura del proyecto h4{
+    padding: 4rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    
+ }
+
+ .propirdades-grind {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+ }
+ .propiedad-card{
+  padding: 4rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+ }
+ .propiedad-card img{
+
+    padding: 4rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+ }
+
+ .propiedad-card h3{
+    padding: 4rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    
+ }
